@@ -2,10 +2,22 @@ Avant de perdre du temps à résoudre des problèmes d'incompatibilité, il est 
 
 C'est l'objectif des requêtes `HEV` telles que définies par le standard.
 
-Il s'agit d'une simple requête `POST` de type XML contenant avec le contenu suivant : 
+Il s'agit d'une simple requête `POST` de type `text/xml` contenant avec le contenu suivant : 
 
+    <?xml version="1.0" encoding="UTF-8"?>
     <ebicsHEVRequest xmlns="http://www.ebics.org/H000">
         <HostID>XXX</HostID>
     </ebicsHEVRequest>
 
 où XXX doit être remplacé par le `HostID` de l'hôte.
+
+Voici un exemple de réponse possible:
+
+    <?xml version="1.0" encoding="UTF-8"?>
+    <ebicsHEVResponse xmlns="http://www.ebics.org/H000" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.ebics.org/H000 http://www.ebics.org/H000/ebics_hev.xsd">
+        <SystemReturnCode>
+            <ReturnCode>000000</ReturnCode>
+            <ReportText>[EBICS_OK] OK</ReportText>
+        </SystemReturnCode>
+        <VersionNumber ProtocolVersion="H003">02.40</VersionNumber>
+    </ebicsHEVResponse>
