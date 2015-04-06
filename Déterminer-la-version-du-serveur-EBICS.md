@@ -21,3 +21,5 @@ Voici un exemple de réponse possible:
         </SystemReturnCode>
         <VersionNumber ProtocolVersion="H003">02.40</VersionNumber>
     </ebicsHEVResponse>
+
+Dans ce cas précis, le serveur ne supporte donc pas H004 de EBICS 2.5 mais prend en charge H003 de EBICS 2.4
