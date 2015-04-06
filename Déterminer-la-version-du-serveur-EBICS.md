@@ -23,3 +23,7 @@ Voici un exemple de réponse possible:
     </ebicsHEVResponse>
 
 Dans ce cas précis, le serveur ne supporte donc pas H004 de EBICS 2.5 mais prend en charge H003 de EBICS 2.4
+
+Vous pouvez tester votre propre banque en utilisant le script [bin/hev.php](https://github.com/Synap/FReeEBICS/blob/45bc1685563d49aff554c8bed47d57450135628b/bin/hev.php) : 
+
+    php bin/hev.php <url-de-votre-serveur> <HostID>
