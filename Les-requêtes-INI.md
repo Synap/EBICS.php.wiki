@@ -1,4 +1,4 @@
-Une requête de type INI sert à transmettre la clés publique concernant pour les signatures.
+Une requête de type INI sert à transmettre la clés publique concernant les signatures.
 
     <?xml version="1.0" encoding="UTF-8"?>
     <SignaturePubKeyOrderData xmlns="http://www.ebics.org/S001" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.ebics.org/S001 http://www.ebics.org/S001/ebics_signature.xsd">
