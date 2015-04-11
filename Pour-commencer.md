@@ -25,7 +25,7 @@ Initialisation
 
 Il est généralement nécessaire d'envoyer un courrier à sa banque contenant les informations publiques relatives aux clés privées. (La génération automatique d'une telle lettre est prévue au programme).
 
-Par la suite, la transmission des informations relatives aux 3 paires de clés doit d'effectuer au travers de deux requêtes différentes:
+Par la suite, la transmission des informations relatives aux 3 paires de clés doit s'effectuer au travers de deux requêtes différentes:
 
 - Les requêtes `INI` ont pour but de transmettre la clé publique relative aux signatures électroniques
 - Les requêtes `HIA`, quant à elles transmettent à la fois la clé publique relative à l'authentification et au chiffrement
