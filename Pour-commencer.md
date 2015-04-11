@@ -28,6 +28,6 @@ Il est généralement nécessaire d'envoyer un courrier à sa banque contenant l
 Par la suite, la transmission des informations relatives aux 3 paires de clés doit s'effectuer au travers de deux requêtes différentes:
 
 - Les requêtes `INI` ont pour but de transmettre la clé publique relative aux signatures électroniques
-- Les requêtes `HIA`, quant à elles transmettent à la fois la clé publique relative à l'authentification et au chiffrement
+- Les requêtes `HIA`, quant à elles transmettent à la fois la clé publique relative à l'authentification et celle relative au chiffrement
 
 Lorsque les deux requêtes ont été transmises et qu'aucune erreur n'est survenue, le client est considéré comme "initialisé".
