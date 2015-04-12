@@ -15,13 +15,9 @@ Chacune des 3 paires a un objectif précis:
 
 Pour les initiés:
 
-    openssl genrsa -out sign.pem 2048
-    openssl genrsa -out auth.pem 2048
-    openssl genrsa -out crypt.pem 2048
-
-    openssl req -new -x509 -days 365 -key sign.pem -out sign.crt
-    openssl req -new -x509 -days 365 -key auth.pem -out auth.crt
-    openssl req -new -x509 -days 365 -key crypt.pem -out crypt.crt
+    openssl req -x509 -nodes -days 365 -newkey rsa:2048 -out auth.crt -keyout auth.key
+    openssl req -x509 -nodes -days 365 -newkey rsa:2048 -out sign.crt -keyout sign.key
+    openssl req -x509 -nodes -days 365 -newkey rsa:2048 -out crypt.crt -keyout crypt.key
 
 
 Initialisation
