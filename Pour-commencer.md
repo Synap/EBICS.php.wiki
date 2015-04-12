@@ -19,6 +19,10 @@ Pour les initiés:
     openssl genrsa -out auth.pem 2048
     openssl genrsa -out crypt.pem 2048
 
+    openssl req -new -x509 -days 365 -key sign.pem -out sign.crt
+    openssl req -new -x509 -days 365 -key auth.pem -out auth.crt
+    openssl req -new -x509 -days 365 -key crypt.pem -out crypt.crt
+
 
 Initialisation
 --------------
