@@ -6,5 +6,6 @@ En attendant de pouvoir gérer ce genre de fichier, le mieux est d'utiliser ces 
 
     # On exporte le certificat dont l'alias est "TARTAMPION"
     keytool -export -alias TARTAMPION -keystore monkeystore.jks -storepass motdepasse -file tartampion.der
+    
     # On convertie le certificat du format DER vers le format PEM:
     openssl x509 -in tartampion.der -inform DER -out tartampion.pem -outform PEM
