@@ -9,7 +9,7 @@ This is not more than a `POST` request of type `text/xml` with this content :
         <HostID>XXX</HostID>
     </ebicsHEVRequest>
 
-when XXX is your the `HostID` of your host.
+where XXX is your the `HostID` of your host.
 
 The server should answer something like this :
 
